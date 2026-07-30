@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pop's Cinema Snacks — Pipocas Gourmet</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Marquee top bar -->
+<div class="marquee-bar">
+  <div class="marquee-track">
+    <span>★ NOVIDADE: COMBO FAMÍLIA ★ PIPOCA FRESCA TODOS OS DIAS ★ RETIRADA EM 20 MINUTOS ★ ENTREGA EM TODA A CIDADE ★ NOVIDADE: COMBO FAMÍLIA ★ PIPOCA FRESCA TODOS OS DIAS ★ RETIRADA EM 20 MINUTOS ★ ENTREGA EM TODA A CIDADE ★</span>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#topo" class="logo">
+      <i class="fa-solid fa-clapperboard"></i>
+      <span>Pop's Cinema</span>
+    </a>
+    <nav class="main-nav">
+      <a href="#sabores">Sabores</a>
+      <a href="#sobre">Nossa História</a>
+      <a href="#combos">Combos</a>
+      <a href="#contato">Visite</a>
+    </nav>
+    <a href="#combos" class="btn btn-ticket">
+      <span>Peça já</span>
+    </a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="topo">
+  <div class="hero-stripes" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">Sessão especial · Toda semana</p>
+      <h1>A pipoca que <span class="hero-highlight">rouba a cena</span> antes do filme começar.</h1>
+      <p class="hero-sub">Pipocas estouradas na hora, em três atos: clássica e salgada, doce de confeitaria e criações gourmet autorais. Sem pressa, sem fila, sem milho velho.</p>
+      <div class="hero-actions">
+        <a href="#sabores" class="btn btn-primary">Ver o cardápio</a>
+        <a href="#sobre" class="btn btn-outline">Conhecer a história</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>12</strong>
+          <span>sabores na vitrine</span>
+        </div>
+        <div class="stat">
+          <strong>100%</strong>
+          <span>estourada no dia</span>
+        </div>
+        <div class="stat">
+          <strong>1948</strong>
+          <span>receita original</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="ticket-frame">
+        <img src="imgs/pipocatelainicial.avif" alt="Balde de pipoca fresca e estourada">
+        <div class="ticket-stub">
+          <i class="fa-solid fa-ticket"></i>
+          <span>Admit One</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SABORES -->
+<section class="section sabores" id="sabores">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">No cardápio</p>
+      <h2>Três sessões, um único milho premium</h2>
+      <p class="section-sub">Cada categoria é estourada e temperada em panela própria, para o sabor nunca se misturar.</p>
+    </div>
+
+    <div class="flavor-grid">
+      <article class="flavor-card">
+        <div class="flavor-img">
+          <img src="imgs/pipocamanteigaesalmarinho.avif" alt="Pipoca salgada tradicional">
+        </div>
+        <div class="flavor-body">
+          <span class="flavor-tag tag-salgada">Sessão Salgada</span>
+          <h3>Manteiga &amp; Sal Marinho</h3>
+          <p>A clássica que nunca sai de moda. Manteiga derretida na hora e flocos de sal marinho de Marajó.</p>
+          <span class="flavor-price">R$ 14,90</span>
+        </div>
+      </article>
+
+      <article class="flavor-card">
+        <div class="flavor-img">
+          <img src="imgs/pipocacarameloqueimado.jpg" alt="Pipoca doce caramelizada">
+        </div>
+        <div class="flavor-body">
+          <span class="flavor-tag tag-doce">Sessão Doce</span>
+          <h3>Caramelo Queimado</h3>
+          <p>Caramelo artesanal cozido em ponto de quebrar, com toque de fleur de sel para equilibrar.</p>
+          <span class="flavor-price">R$ 17,90</span>
+        </div>
+      </article>
+
+      <article class="flavor-card">
+        <div class="flavor-img">
+          <img src="imgs/pipocaparmesão.png" alt="Pipoca gourmet com queijo e especiarias">
+        </div>
+        <div class="flavor-body">
+          <span class="flavor-tag tag-gourmet">Sessão Gourmet</span>
+          <h3>Parmesão &amp; Trufa</h3>
+          <p>Parmesão envelhecido 24 meses, óleo de trufa negra e uma pitada de pimenta rosa.</p>
+          <span class="flavor-price">R$ 24,90</span>
+        </div>
+      </article>
+
+      <article class="flavor-card">
+        <div class="flavor-img">
+          <img src="imgs/pipocaconfete.png" alt="Pipoca colorida candy">
+        </div>
+        <div class="flavor-body">
+          <span class="flavor-tag tag-doce">Sessão Doce</span>
+          <h3>Candy Confete</h3>
+          <p>Cobertura de chocolate branco e confetes coloridos crocantes — a preferida da matinê infantil.</p>
+          <span class="flavor-price">R$ 19,90</span>
+        </div>
+      </article>
+
+      <article class="flavor-card">
+        <div class="flavor-img">
+          <img src="imgs/pipocapimenta.jpg" alt="Pipoca picante com pimenta">
+        </div>
+        <div class="flavor-body">
+          <span class="flavor-tag tag-gourmet">Sessão Gourmet</span>
+          <h3>Chili Picante</h3>
+          <p>Mix de pimentas tostadas, limão seco e um fio de mel para domar o fogo.</p>
+          <span class="flavor-price">R$ 22,90</span>
+        </div>
+      </article>
+
+      <article class="flavor-card">
+        <div class="flavor-img">
+          <img src="imgs/pipocacombacon.webp" alt="Pipoca salgada com manteiga em balde">
+        </div>
+        <div class="flavor-body">
+          <span class="flavor-tag tag-salgada">Sessão Salgada</span>
+          <h3>Bacon &amp; Cebola</h3>
+          <p>Bacon crocante moído na hora com cebola caramelizada em pó. Aviso: vicia.</p>
+          <span class="flavor-price">R$ 21,90</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="section sobre" id="sobre">
+  <div class="container sobre-inner">
+    <div class="sobre-img">
+      <img src="imgs/cinemacheio.avif" alt="Máquina antiga de pipoca estilo cinema">
+    </div>
+    <div class="sobre-text">
+      <p class="eyebrow">Desde 1948</p>
+      <h2>De um carrinho na esquina do cinema de bairro até aqui</h2>
+      <p>Tudo começou com o carrinho do seu Joaquim, estacionado na frente do antigo Cine Ideal. Era ele quem vendia pipoca quentinha pra fila do filme das sete — sempre na mesma receita, sempre no mesmo ponto de sal.</p>
+      <p>Hoje seguimos o mesmo ritual: o milho é estourado em pequenas porções, várias vezes ao dia, para nunca servir pipoca murcha. As receitas doces e gourmet vieram depois, mas o respeito pelo grão continua o mesmo.</p>
+      <ul class="sobre-list">
+        <li><i class="fa-solid fa-seedling"></i> Milho de produtores parceiros, sem OGM</li>
+        <li><i class="fa-solid fa-fire-burner"></i> Estourada em pequenas levas, várias vezes por dia</li>
+        <li><i class="fa-solid fa-leaf"></i> Embalagens compostáveis</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- COMBOS -->
+<section class="section combos" id="combos">
+  <div class="container">
+    <div class="section-head light">
+      <p class="eyebrow">Para compartilhar</p>
+      <h2>Combos para a sessão completa</h2>
+      <p class="section-sub">Ideal pra maratona de filmes, encontro em casa ou pra não ter que escolher só um sabor.</p>
+    </div>
+
+    <div class="combo-grid">
+      <article class="combo-card">
+        <div class="combo-ribbon">Mais pedido</div>
+        <h3>Combo Duo</h3>
+        <p class="combo-desc">2 baldes médios — um salgado, um doce — + 2 refrigerantes artesanais.</p>
+        <span class="combo-price">R$ 49,90</span>
+        <a href="#contato" class="btn btn-primary btn-block">Quero esse</a>
+      </article>
+
+      <article class="combo-card combo-card--feature">
+        <div class="combo-ribbon">Família</div>
+        <h3>Combo Cinema em Casa</h3>
+        <p class="combo-desc">1 balde grande gourmet à escolha + 1 balde grande clássico + 4 bebidas + brinde surpresa.</p>
+        <span class="combo-price">R$ 89,90</span>
+        <a href="#contato" class="btn btn-primary btn-block">Quero esse</a>
+      </article>
+
+      <article class="combo-card">
+        <h3>Combo Solo</h3>
+        <p class="combo-desc">1 balde pequeno do sabor que quiser + 1 bebida gelada.</p>
+        <span class="combo-price">R$ 24,90</span>
+        <a href="#contato" class="btn btn-primary btn-block">Quero esse</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO / FOOTER -->
+<footer class="site-footer" id="contato">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="#topo" class="logo logo-light">
+        <i class="fa-solid fa-clapperboard"></i>
+        <span>Pop's Cinema</span>
+      </a>
+      <p>Pipocaria de bairro com receitas de 1948. Salgadas, doces e gourmet — estouradas na hora, todos os dias.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Visite a loja</h4>
+      <p><i class="fa-solid fa-location-dot"></i> Rua das Sessões, 248 — Centro</p>
+      <p><i class="fa-solid fa-clock"></i> Ter a Dom · 14h às 22h</p>
+      <p><i class="fa-solid fa-phone"></i> (11) 4002-8922</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Receba novidades</h4>
+      <p>Sabores da semana e promoções da matinê, direto na sua caixa de entrada.</p>
+      <form class="newsletter" onsubmit="return false;">
+        <input type="email" placeholder="seu@email.com" aria-label="E-mail">
+        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Pop's Cinema Snacks. Página fictícia criada para demonstração.</p>
+  </div>
+</footer>
+
+</body>
+</html>
